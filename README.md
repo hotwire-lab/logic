@@ -15,7 +15,7 @@ A zero-install **Progressive Web App (PWA)** built with **Rust + WebAssembly** (
 ## Features
 
 * **Unified HotWire Shell (`hotwire-core`):**
-  * Top toolbar with instant **Logic / Scope / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.2.1+` — automatically disconnects and displays a one-click **Flash Firmware** prompt on mismatch), and swipeable mobile **BottomSheet** Web Flasher (`0xF0` auto-reboot to ROM bootloader + bundled `.bin` flashing via `esptool-js`).
+  * Top toolbar with instant **Logic / Scope / Bench / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.2.1+` — automatically disconnects and displays a one-click **Flash Firmware** prompt on mismatch), and swipeable mobile **BottomSheet** Web Flasher (`0xF0` auto-reboot to ROM bootloader + bundled `.bin` flashing via `esptool-js`).
 * **Dual-Platform USB Connectivity:**
   * **Desktop Chrome / Edge:** **Web Serial API** with automatic zero-touch hot-plug reconnection.
   * **Android Chrome / Tablets:** **WebUSB API** targeting CDC-ACM / Espressif (`0x303A`) / Seeed (`0x2886`) interfaces with explicit `SET_CONTROL_LINE_STATE` (`0x22`, `value: 0x0003`) control transfer.
